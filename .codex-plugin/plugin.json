@@ -1,0 +1,10 @@
+{
+  "name": "ltx-video",
+  "version": "0.0.1",
+  "description": "RunAPI LTX Video skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
+  "skills": [
+    {
+      "path": "skills/ltx-video/SKILL.md"
+    }
+  ]
+}
